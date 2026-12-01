@@ -22,6 +22,7 @@ bitcoin_price_prediction/
 ├── data/
 │   └── bitcoin.csv          # Raw OHLC dataset
 ├── outputs/                 # Generated charts + model_results.csv
+├── screenshots/             # Images shown in this README
 ├── main.py                  # Full pipeline (EDA → FE → train → evaluate)
 ├── requirements.txt
 └── README.md
@@ -90,35 +91,31 @@ All plots and the model results CSV are written to `./outputs/`.
 
 ## Screenshots
 
-<img width="1306" height="948" alt="Screenshot 2026-06-03 at 3 21 50 PM" src="https://github.com/user-attachments/assets/24a9ab13-dedf-4dee-88a6-3e2cdc29fdca" />
+Captured from a run of `python main.py`. The images are stored in [`screenshots/`](screenshots/).
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="886" height="886" alt="Screenshot 2026-06-03 at 3 26 14 PM" src="https://github.com/user-attachments/assets/e8be3105-2501-4df7-a4c5-18ee989733ee" />
+### Bitcoin close price
+![Bitcoin close price](screenshots/01_close_price.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="865" height="806" alt="Screenshot 2026-06-03 at 3 26 27 PM" src="https://github.com/user-attachments/assets/2ada0eb9-ab62-45d6-bfe6-0ef9b9ca50d2" />
+### OHLC distributions
+![OHLC distributions](screenshots/02_distributions.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1082" height="385" alt="Screenshot 2026-06-03 at 3 26 58 PM" src="https://github.com/user-attachments/assets/3b76bc2a-c8e7-484c-8481-33ea70b89170" />
+### OHLC boxplots
+![OHLC boxplots](screenshots/03_boxplots.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1086" height="555" alt="Screenshot 2026-06-03 at 3 27 08 PM" src="https://github.com/user-attachments/assets/ca773e26-cadd-4798-9b74-0abbe16ba233" />
+### Yearly averages
+![Yearly averages](screenshots/04_yearly_averages.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1086" height="554" alt="Screenshot 2026-06-03 at 3 27 25 PM" src="https://github.com/user-attachments/assets/629a7098-909f-4633-a6ee-701a42e448c5" />
+### Target class distribution
+<img src="screenshots/05_target_distribution.png" alt="Target class distribution" width="450" />
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="677" height="558" alt="Screenshot 2026-06-03 at 3 27 45 PM" src="https://github.com/user-attachments/assets/033c637f-74ac-4a8c-9557-de9069f69c9f" />
+### High-correlation heatmap
+<img src="screenshots/06_correlation_heatmap.png" alt="High-correlation heatmap" width="600" />
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1205" height="477" alt="Screenshot 2026-06-03 at 3 27 50 PM" src="https://github.com/user-attachments/assets/787f1011-7925-45a7-a92d-b78ebe0d78a8" />
+### Confusion matrix (Logistic Regression)
+<img src="screenshots/07_confusion_matrix.png" alt="Confusion matrix" width="500" />
+
+### Model results (terminal output)
+![Model results terminal output](screenshots/08_model_results_terminal.png)
 
 ## Author
 
